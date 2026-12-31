@@ -1,0 +1,21 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.9*%
+%TF.CreationDate,2026-12-31T02:30:50-05:00*%
+%TF.ProjectId,4590-15-256-RevC,34353930-2d31-4352-9d32-35362d526576,C*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,NonPlated,1,4,NPTH,Drill*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-31 02:30:50*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentDrill*%
+%ADD10C,2.500000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,M1*%
+X91750000Y-29750000D03*
+M02*
